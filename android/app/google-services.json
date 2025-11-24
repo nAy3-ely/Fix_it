@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876825127268",
+    "project_id": "fix-it-1f4fd",
+    "storage_bucket": "fix-it-1f4fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876825127268:android:3a5993e4cc92e095887271",
+        "android_client_info": {
+          "package_name": "com.example.deber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUO4G7X3-girWK3pjD-QobjD9NtGp6m1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
